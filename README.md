@@ -64,7 +64,7 @@
 finance-app/
 ├── backend/
 │   └── FinanceApp.API/
-│       ├── Controllers/          # API endpoints
+│       ├── Controllers/         # API endpoints
 │       ├── Models/              # Database entities
 │       ├── DTOs/                # Data Transfer Objects
 │       ├── Repositories/        # Data access layer
@@ -114,13 +114,13 @@ finance-app/
 
 **1. Clone the repository**
 ```bash
-git clone https://github.com/yourusername/finance-management-system.git
+git clone https://github.com/arinaminko10/finance-management-system.git
 cd finance-management-system
 ```
 
 **2. Start the database**
 ```bash
-docker run -e "ACCEPT_EULA=Y" -e "MSSQL_SA_PASSWORD=YourPassword123!" \
+docker run -e "ACCEPT_EULA=Y" -e "MSSQL_SA_PASSWORD=Chuchundra23" \
    -p 1433:1433 --name finance-mssql \
    -d mcr.microsoft.com/mssql/server:2022-latest
 ```
@@ -146,9 +146,9 @@ Frontend will run on `http://localhost:5173`
 
 | Role | Email | Password |
 |------|-------|----------|
-| Admin | admin@financeapp.com | Admin123! |
-| Manager | manager@financeapp.com | Manager123! |
-| User | user@example.com | User123! |
+| Admin | arina23@swaga.com | Admin123! |
+| Manager | adilyabillion@rich.com | Manager123! |
+| User | user@financeapp.com | User123! |
 
 ## 💻 API Endpoints
 
@@ -252,17 +252,6 @@ export const useAuthStore = defineStore('auth', {
 - [x] Database migrations
 - [x] Seed data for testing
 
-## 🔮 Future Enhancements
-
-- [ ] Email notifications
-- [ ] Export to PDF/Excel
-- [ ] Recurring transactions
-- [ ] Multi-currency support
-- [ ] Mobile app (React Native)
-- [ ] Advanced analytics with ML
-- [ ] Bill reminders
-- [ ] Receipt scanning (OCR)
-
 ## 📚 Learning Outcomes
 
 This project demonstrates:
@@ -290,9 +279,8 @@ Developed as a coursework project at **MADI** (Moscow Automobile and Road Constr
 
 **Arina Minko**
 - Email: arinaminko10@gmail.com
-- GitHub: [@yourusername](https://github.com/yourusername)
-- LinkedIn: [Your LinkedIn](https://linkedin.com/in/yourprofile)
 - University: MADI, Computer Science and Engineering
+
 
 ## 📄 License
 
@@ -301,10 +289,3 @@ This project is part of academic coursework. All rights reserved.
 ---
 
 ⭐ **If you find this project useful, please consider giving it a star!**
-
-## 🙏 Acknowledgments
-
-- MADI faculty for project guidance
-- ASP.NET Core documentation
-- Vue.js community resources
-- Chart.js for visualization library
