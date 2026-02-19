@@ -1,0 +1,17 @@
+body {
+  background-color: #ffe6f0;
+  color: #4d004d; /* темно-фиолетово-розовый для текста */
+  font-family: Arial, sans-serif;
+}
+
+button {
+  background-color: #ff99cc;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 6px 12px;
+}
+
+button:hover {
+  background-color: #ff66aa;
+}

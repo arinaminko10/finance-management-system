@@ -1,0 +1,31 @@
+:root {
+  --primary-color: #ff69b4;
+  --primary-color-text: #ffffff;
+}
+
+body {
+  background-color: #fff0f6;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont;
+}
+
+.p-button {
+  background-color: #ff69b4 !important;
+  border-color: #ff69b4 !important;
+}
+
+.p-button:hover {
+  background-color: #ff85c1 !important;
+}
+
+.p-inputtext:focus {
+  border-color: #ff69b4 !important;
+  box-shadow: 0 0 0 1px #ff69b4 !important;
+}
+
+.p-card {
+  border-radius: 16px;
+}
+
+h1, h2, h3 {
+  color: #c2185b;
+}
